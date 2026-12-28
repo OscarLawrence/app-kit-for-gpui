@@ -1,5 +1,9 @@
 # App Kit for GPUI
 
+> **This kit has moved.** It is now developed in [App Kit](https://github.com/OscarLawrence/app-kit), in
+> [`kits/gpui`](https://github.com/OscarLawrence/app-kit/tree/main/kits/gpui), with its full history. This repository is
+> archived and stays available for existing links and releases.
+
 An opinionated Rust development kit for building local-first GPUI desktop
 applications with people and coding agents. Counter demonstrates the shared
 palette and GPUI startup. Focus exercises the standalone scaffold in a
